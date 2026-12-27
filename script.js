@@ -212,8 +212,4 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
     }
   }
   search.addEventListener("input",filterProjects);loadRepositories();
-})();'''
-(out/"index.html").write_text(html, encoding="utf-8")
-(out/"styles.css").write_text(css, encoding="utf-8")
-(out/"script.js").write_text(js, encoding="utf-8")
-print("Created:", *(str(p) for p in out.iterdir()), sep="\n")
+})();
