@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="John Britto — Data Analytics Graduate and MERN Stack Developer. Explore my portfolio as an interactive solar system.">
+  <meta name="theme-color" content="#02040a">
+  <title>John Britto | Solar System Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <div id="space" aria-label="Interactive 3D solar system portfolio">
+    <div class="space-grain"></div>
+    <header class="topbar">
+      <a class="wordmark" href="#home"><span class="mark">JB</span><span>EXPLORE JOHN'S UNIVERSE</span></a>
+      <button class="more-button" id="more-button" type="button" aria-expanded="false">☰ <span>MORE</span></button>
+      <nav class="more-menu" id="more-menu" aria-label="More links">
+        <a href="https://github.com/JohnBrits" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/john-britto-52872832b" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="mailto:brittojohn289@gmail.com">Email ↗</a>
+      </nav>
+    </header>
+
+    <div id="solar-stage"></div>
+    <div class="scene-title"><span class="live-dot"></span> DATA ANALYTICS <b>×</b> WEB DEVELOPMENT</div>
+
+    <aside class="planet-panel" id="planet-panel" aria-live="polite">
+      <button class="panel-close" id="panel-close" aria-label="Close details">×</button>
+      <p class="panel-kicker" id="panel-kicker">WELCOME TO MY UNIVERSE</p>
+      <h1 id="panel-title">Hi, I'm John Britto.</h1>
+      <p class="panel-description" id="panel-description">A Data Analytics graduate developing skills in the MERN stack and turning data into clear, actionable insights.</p>
+      <div class="panel-facts" id="panel-facts">
+        <div><span>FOCUS</span><strong>Data · Web · Learning</strong></div>
+        <div><span>STATUS</span><strong class="available">Open to opportunities</strong></div>
+      </div>
+      <div class="panel-actions" id="panel-actions">
+        <a class="panel-link primary-link" href="#projects">Explore projects ↗</a>
+        <a class="panel-link" href="mailto:brittojohn289@gmail.com">Get in touch</a>
+      </div>
+    </aside>
+
+    <aside class="howto" id="howto">
+      <button class="howto-close" id="howto-close" aria-label="Hide navigation tips">×</button>
+      <h2>HOW TO NAVIGATE</h2>
+      <p><b>Click & drag:</b> Rotate the solar system.</p>
+      <p><b>Scroll:</b> Zoom in and out.</p>
+      <p><b>Click a planet:</b> Open a portfolio section.</p>
+      <p><b>Reset:</b> Return to the full universe view.</p>
+    </aside>
+
+    <div class="bottom-actions">
+      <button class="pill-action" data-planet="projects">◉ &nbsp; PROJECT ARCHIVE</button>
+      <button class="pill-action" data-planet="skills">✧ &nbsp; MY TOOLKIT</button>
+      <button class="pill-action" data-planet="contact">◎ &nbsp; MAKE CONTACT</button>
+    </div>
+
+    <div class="view-controls">
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+      <button id="zoom-out" aria-label="Zoom out">−</button>
+      <button id="reset-view" aria-label="Reset view">⌗</button>
+    </div>
+    <button class="help-button" id="help-button" aria-label="Show navigation help">?</button>
+    <div class="planet-hint" id="planet-hint">SELECT A PLANET TO EXPLORE</div>
+    <div class="loading" id="loading"><span></span> PREPARING YOUR UNIVERSE…</div>
+  </div>
+
+  <main class="below-content">
+    <section class="content-section" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-heading"><div><h2>Projects from my <span>universe.</span></h2><p>Live repositories loaded directly from GitHub.</p></div>
+        <a class="text-link" href="https://github.com/JohnBrits?tab=repositories" target="_blank" rel="noreferrer">All repositories ↗</a>
+      </div>
+      <div class="project-toolbar">
+        <label class="search-box">⌕ <input id="project-search" type="search" placeholder="Search repositories..." aria-label="Search repositories"></label>
+        <span class="repo-count" id="repo-count">Loading repositories…</span>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite">
+        <article class="project-card skeleton-card"><div></div><div></div><div></div></article>
+        <article class="project-card skeleton-card"><div></div><div></div><div></div></article>
+      </div>
+      <p class="github-note" id="github-note">Repository details are fetched from the GitHub public API.</p>
+    </section>
+    <footer><span>© <span id="year"></span> John Britto</span><span>Made with curiosity <b>✦</b> and a little cosmic energy.</span><a href="#space">Back to universe ↑</a></footer>
+  </main>
+</body>
+</html>
