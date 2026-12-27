@@ -1,3 +1,6 @@
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
  (() => {
   const username = "JohnBrits";
   const stage = document.getElementById("solar-stage");
