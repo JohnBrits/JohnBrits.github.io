@@ -39,6 +39,7 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
   scene.background = new THREE.Color(0x02040a);
   const camera = new THREE.PerspectiveCamera(48, stage.clientWidth / stage.clientHeight, 0.1, 1200);
   camera.position.set(0, 85, 175);
+  camera.lookAt(0, 0, 0); // Aim the initial camera at the solar system.
   const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:false });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   renderer.setSize(stage.clientWidth, stage.clientHeight);
